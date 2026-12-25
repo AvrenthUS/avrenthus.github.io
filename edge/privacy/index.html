@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDGE privacy policy</title>
+<meta name="claude:search" content="The privacy policy for EDGE, a 3D hologram arcade game for the folding iPhone. It explains that game progress and settings stay on the phone, that ads are served by Google AdMob, and how players can limit ad tracking. A plain, readable legal page with a simple diagram of what stays on the device and what goes to the ad provider.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal document, calm and plain: a well-set policy people can actually read
+   IDEA the app's privacy sheet as a printed leaflet: conclusion first, then the detail
+   PICTURE a two-zone diagram: the phone (what stays) and the ad provider (what goes)
+   COLOUR white ground, near-black ink, one sober blue for links and the ad zone; night is the same idea dark
+   TYPE Figtree 800 for headings, Figtree 400 for text
+   LAYOUT title and summary across the top, diagram beneath at full width; on a phone everything stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1216);--ink:light-dark(#15181d,#e9ecf1);--soft:light-dark(#545b66,#a8b0bc);--rule:light-dark(#e2e5ea,#262c34);--blue:light-dark(#1f56c9,#7aa6ff);--blueTint:light-dark(#eef3fd,#16213a);--panel:light-dark(#f6f7f9,#161a20)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px)}
+h1{font-weight:800;font-size:clamp(32px,6vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-weight:800;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:40px 0 10px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--blue);text-underline-offset:2px}
+.meta{color:var(--soft);font-size:15px;margin-bottom:22px}
+.lead{font-size:19px;max-width:62ch}
+.diagram{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch;margin:30px 0 8px}
+.zone{border:1px solid var(--rule);border-radius:16px;padding:20px 20px 16px;background:var(--panel)}
+.zone.ads{background:var(--blueTint);border-color:color-mix(in srgb,var(--blue) 35%,transparent)}
+.zone h3{margin:0 0 4px;font-size:18px;font-weight:800}
+.zone .sub{color:var(--soft);font-size:14px;margin-bottom:12px}
+.zone ul{list-style:none;padding:0;margin:0}
+.zone li{display:flex;gap:10px;align-items:baseline;font-size:15px;border-top:1px solid var(--rule);padding:8px 0;margin:0}
+.zone li:first-child{border-top:0}
+.dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--ink);transform:translateY(-1px)}
+.ads .dot{background:var(--blue)}
+.arrow{display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--soft);font-size:13px;text-align:center;width:92px}
+.arrow svg{width:72px;height:24px}
+.phone{display:flex;gap:14px;align-items:flex-start}
+.phone svg{flex:none;width:46px;height:62px}
+.note{font-size:14px;color:var(--soft);margin-top:8px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin:30px 0 0;font-size:15px}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 14px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;color:var(--soft);font-size:14px}
+.scroll{overflow-x:auto}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+@media(max-width:640px){
+.diagram{grid-template-columns:minmax(0,1fr)}
+.arrow{width:auto;flex-direction:row;gap:8px}
+.arrow svg{transform:rotate(90deg);width:28px}
+table{font-size:14px}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}
+.stack td{border:0;padding:3px 0}
+.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--soft)}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>EDGE privacy policy</h1>
+  <div class="meta">Effective December 23, 2026</div>
+  <p class="lead">EDGE has no accounts and no servers of its own. Your progress and settings stay on your device. What leaves it is the data Google AdMob, our ad provider, uses to show ads, and, if you use Apple’s Game Center, your scores.</p>
+
+  <section class="diagram" aria-label="Where data goes">
+    <div class="zone">
+      <div class="phone">
+        <svg viewBox="0 0 46 62" aria-hidden="true"><rect x="3" y="2" width="40" height="58" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="3" y1="31" x2="43" y2="31" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="23" cy="20" r="4" fill="currentColor"/></svg>
+        <div><h3>Stays on your device</h3><div class="sub">Never sent to us</div></div>
+      </div>
+      <ul>
+        <li><span class="dot"></span>Best scores, missions, level, shards and skins</li>
+        <li><span class="dot"></span>Sound, haptics and tilt settings</li>
+        <li><span class="dot"></span>Motion sensor readings, used live to roll the ball</li>
+      </ul>
+    </div>
+    <div class="arrow" aria-hidden="true">
+      <svg viewBox="0 0 72 24"><path d="M2 12h62M54 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>only for ads</span>
+    </div>
+    <div class="zone ads">
+      <h3>Goes to Google AdMob</h3>
+      <div class="sub">To pick, show and count ads</div>
+      <ul>
+        <li><span class="dot"></span>IP address and approximate location from it</li>
+        <li><span class="dot"></span>Device and app details (model, iOS version, app version)</li>
+        <li><span class="dot"></span>Ad views, taps and whether a video was finished</li>
+        <li><span class="dot"></span>Diagnostics about how ads load</li>
+        <li><span class="dot"></span>Advertising identifier (IDFA), only if you allow tracking</li>
+      </ul>
+    </div>
+  </section>
+  <p class="note">EDGE asks for Apple’s tracking permission. If you say no, the advertising identifier (IDFA) is not available to the game or to Google, and the game plays exactly the same.</p>
+
+  <nav class="toc" aria-label="Sections">
+    <a href="#info">What we collect</a><a href="#ads">Ads</a><a href="#apple">Game Center and purchases</a><a href="#choices">Your choices</a><a href="#children">Children</a><a href="#camera">Sensors</a><a href="#rights">Your rights</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+  </nav>
+
+  <h2 id="info">We don't collect personal information</h2>
+  <p>EDGE does not ask for your name, email, contacts, photos or precise location, and it has no sign-in. The game does not send anything to us. The data it keeps is stored by iOS inside the app on your device:</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Data</th><th>Why</th><th>Where it lives</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Data">Scores, missions, level, shards and skins</td><td data-l="Why">To keep your progress</td><td data-l="Where it lives">On your device</td></tr>
+      <tr><td data-l="Data">Settings (volume, haptics, tilt)</td><td data-l="Why">To keep the game the way you like it</td><td data-l="Where it lives">On your device</td></tr>
+      <tr><td data-l="Data">Ad consent choice</td><td data-l="Why">To remember your answer to the consent form</td><td data-l="Where it lives">On your device</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Deleting the app deletes all of it. If your device backs up to iCloud, these settings may be included in your own backup, which Apple holds under its own privacy policy.</p>
+
+  <h2 id="ads">Ads are served by Google AdMob</h2>
+  <p>EDGE is free and supported by ads. They never appear while you’re playing a run: a banner shows on the main menu, a full-screen ad may show between runs (at most every few runs), and you can choose to watch a short video for an extra life. The optional Remove Ads purchase turns off the banner and the ads between runs.</p>
+  <p>To do this, the Google Mobile Ads SDK built into the app collects the information shown above and sends it to Google. Google uses it to deliver and measure ads, limit how often you see the same one, and prevent fraud. Without permission to track, ads are not personalized using the advertising identifier. Google's use of this data is covered by Google's own policies:</p>
+  <ul>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  </ul>
+  <p>We don't sell your personal information, and we don't receive personal information about you from Google; we only see totals, such as how many ads were shown.</p>
+
+  <h2 id="apple">Game Center and purchases are handled by Apple</h2>
+  <p>If you’re signed in to Game Center, your scores are sent to Apple’s leaderboards under your Game Center profile. The Remove Ads purchase is processed by Apple; we never receive your payment details. Both are covered by <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+
+  <h2 id="choices">Your choices</h2>
+  <ul>
+    <li><strong>Consent (EEA, UK and Switzerland).</strong> Google’s consent form lets you accept or refuse personalized ads. Where it applies, you can change your answer in EDGE under Settings, Ads, Privacy Choices.</li>
+    <li><strong>Ad tracking.</strong> Say no when Apple’s prompt appears, or change it later in iOS Settings, Privacy &amp; Security, Tracking.</li>
+    <li><strong>Extra-life videos are optional.</strong> They only play when you tap the button.</li>
+    <li><strong>Game Center is optional.</strong> The game works without it.</li>
+    <li><strong>Delete everything.</strong> Remove the app to delete all data it stored on your device.</li>
+  </ul>
+
+  <h2 id="children">Children</h2>
+  <p>EDGE is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has provided personal information through the app, contact us and we'll help remove it.</p>
+
+  <h2 id="camera">Motion sensors are used only to play</h2>
+  <p>EDGE reads your device’s motion sensors to roll the ball. The readings are used at once, on the device, and are never stored or sent anywhere. EDGE does not use the camera or the microphone.</p>
+
+  <h2 id="rights">Your rights</h2>
+  <p>Depending on where you live (for example under the GDPR in Europe or the CCPA in California), you may have the right to access, correct or delete personal information, or to object to its use. Because EDGE keeps no personal information on our side, most requests are handled by deleting the app or through Google for ad data. You can manage Google's ad settings at <a href="https://myadcenter.google.com">My Ad Center</a>.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If we change how the app handles data, we'll update this page and its effective date before the new version ships. Significant changes will also be noted in the App Store release notes.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions or requests about privacy: use the contact link on <a href="../">EDGE’s support page</a>.</p>
+
+  <footer>EDGE · Privacy policy · Effective December 23, 2026</footer>
+</main>
+</body>
+</html>
